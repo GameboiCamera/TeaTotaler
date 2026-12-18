@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaiwan Notes ~ small pot tea journal</title>
+<style>
+:root{
+  --bg:#eadfc3; --paper:#f7f0db; --ink:#3a2e1d; --muted:#7a6a48; --line:#8f7f58;
+  --link:#3d6a26; --head:#d8caa0; --hover:#efe5c6; --sand:#eadfbd; --sandline:#cdbd8f; --rock:#6d675c;
+  --bgimg:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22360%22 height=%22360%22%3E%3Crect width=%22360%22 height=%22360%22 fill=%22%23eadfc3%22/%3E%3Crect x=%2228%22 width=%2212%22 height=%22360%22 fill=%22%23b8bc86%22 opacity=%220.55%22/%3E%3Crect x=%2227%22 y=%2268%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%2262%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(-28 54 62)%22/%3E%3Cellipse cx=%2214%22 cy=%2276%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(24 14 76)%22/%3E%3Crect x=%2227%22 y=%22146%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%22140%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(-28 54 140)%22/%3E%3Cellipse cx=%2214%22 cy=%22154%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(24 14 154)%22/%3E%3Crect x=%2227%22 y=%22224%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%22218%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(-28 54 218)%22/%3E%3Cellipse cx=%2214%22 cy=%22232%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(24 14 232)%22/%3E%3Crect x=%2227%22 y=%22309%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%22303%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(-28 54 303)%22/%3E%3Cellipse cx=%2214%22 cy=%22317%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.55%22 transform=%22rotate(24 14 317)%22/%3E%3Crect x=%22112%22 width=%2216%22 height=%22360%22 fill=%22%23b8bc86%22 opacity=%220.8%22/%3E%3Crect x=%22111%22 y=%2241%22 width=%2218%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%2235%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(-28 142 35)%22/%3E%3Cellipse cx=%2298%22 cy=%2249%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(24 98 49)%22/%3E%3Crect x=%22111%22 y=%22119%22 width=%2218%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%22113%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(-28 142 113)%22/%3E%3Cellipse cx=%2298%22 cy=%22127%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(24 98 127)%22/%3E%3Crect x=%22111%22 y=%22197%22 width=%2218%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%22191%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(-28 142 191)%22/%3E%3Cellipse cx=%2298%22 cy=%22205%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(24 98 205)%22/%3E%3Crect x=%22111%22 y=%22282%22 width=%2218%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%22276%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(-28 142 276)%22/%3E%3Cellipse cx=%2298%22 cy=%22290%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.8%22 transform=%22rotate(24 98 290)%22/%3E%3Crect x=%22205%22 width=%2212%22 height=%22360%22 fill=%22%23b8bc86%22 opacity=%220.5%22/%3E%3Crect x=%22204%22 y=%2260%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%2254%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(-28 231 54)%22/%3E%3Cellipse cx=%22191%22 cy=%2268%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(24 191 68)%22/%3E%3Crect x=%22204%22 y=%22138%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%22132%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(-28 231 132)%22/%3E%3Cellipse cx=%22191%22 cy=%22146%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(24 191 146)%22/%3E%3Crect x=%22204%22 y=%22216%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%22210%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(-28 231 210)%22/%3E%3Cellipse cx=%22191%22 cy=%22224%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(24 191 224)%22/%3E%3Crect x=%22204%22 y=%22301%22 width=%2214%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%22295%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(-28 231 295)%22/%3E%3Cellipse cx=%22191%22 cy=%22309%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.5%22 transform=%22rotate(24 191 309)%22/%3E%3Crect x=%22290%22 width=%2215%22 height=%22360%22 fill=%22%23b8bc86%22 opacity=%220.75%22/%3E%3Crect x=%22289%22 y=%2271%22 width=%2217%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%2265%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(-28 319 65)%22/%3E%3Cellipse cx=%22276%22 cy=%2279%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(24 276 79)%22/%3E%3Crect x=%22289%22 y=%22149%22 width=%2217%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%22143%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(-28 319 143)%22/%3E%3Cellipse cx=%22276%22 cy=%22157%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(24 276 157)%22/%3E%3Crect x=%22289%22 y=%22227%22 width=%2217%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%22221%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(-28 319 221)%22/%3E%3Cellipse cx=%22276%22 cy=%22235%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(24 276 235)%22/%3E%3Crect x=%22289%22 y=%22312%22 width=%2217%22 height=%223%22 fill=%22%239aa06a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%22306%22 rx=%2218%22 ry=%224%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(-28 319 306)%22/%3E%3Cellipse cx=%22276%22 cy=%22320%22 rx=%2216%22 ry=%223.5%22 fill=%22%23a9b878%22 opacity=%220.75%22 transform=%22rotate(24 276 320)%22/%3E%3C/svg%3E");
+}
+[data-theme="dark"]{
+  --bg:#151a13; --paper:#1f261c; --ink:#e6deC2; --muted:#a39a78; --line:#586246;
+  --link:#a8cf78; --head:#2b3526; --hover:#2a3326; --sand:#343a2c; --sandline:#4c543f; --rock:#8a8576;
+  --bgimg:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22360%22 height=%22360%22%3E%3Crect width=%22360%22 height=%22360%22 fill=%22%23151a13%22/%3E%3Crect x=%2228%22 width=%2212%22 height=%22360%22 fill=%22%2327321f%22 opacity=%220.55%22/%3E%3Crect x=%2227%22 y=%2268%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%2262%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(-28 54 62)%22/%3E%3Cellipse cx=%2214%22 cy=%2276%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(24 14 76)%22/%3E%3Crect x=%2227%22 y=%22146%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%22140%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(-28 54 140)%22/%3E%3Cellipse cx=%2214%22 cy=%22154%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(24 14 154)%22/%3E%3Crect x=%2227%22 y=%22224%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%22218%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(-28 54 218)%22/%3E%3Cellipse cx=%2214%22 cy=%22232%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(24 14 232)%22/%3E%3Crect x=%2227%22 y=%22309%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.55%22/%3E%3Cellipse cx=%2254%22 cy=%22303%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(-28 54 303)%22/%3E%3Cellipse cx=%2214%22 cy=%22317%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.55%22 transform=%22rotate(24 14 317)%22/%3E%3Crect x=%22112%22 width=%2216%22 height=%22360%22 fill=%22%2327321f%22 opacity=%220.8%22/%3E%3Crect x=%22111%22 y=%2241%22 width=%2218%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%2235%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(-28 142 35)%22/%3E%3Cellipse cx=%2298%22 cy=%2249%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(24 98 49)%22/%3E%3Crect x=%22111%22 y=%22119%22 width=%2218%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%22113%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(-28 142 113)%22/%3E%3Cellipse cx=%2298%22 cy=%22127%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(24 98 127)%22/%3E%3Crect x=%22111%22 y=%22197%22 width=%2218%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%22191%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(-28 142 191)%22/%3E%3Cellipse cx=%2298%22 cy=%22205%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(24 98 205)%22/%3E%3Crect x=%22111%22 y=%22282%22 width=%2218%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.8%22/%3E%3Cellipse cx=%22142%22 cy=%22276%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(-28 142 276)%22/%3E%3Cellipse cx=%2298%22 cy=%22290%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.8%22 transform=%22rotate(24 98 290)%22/%3E%3Crect x=%22205%22 width=%2212%22 height=%22360%22 fill=%22%2327321f%22 opacity=%220.5%22/%3E%3Crect x=%22204%22 y=%2260%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%2254%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(-28 231 54)%22/%3E%3Cellipse cx=%22191%22 cy=%2268%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(24 191 68)%22/%3E%3Crect x=%22204%22 y=%22138%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%22132%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(-28 231 132)%22/%3E%3Cellipse cx=%22191%22 cy=%22146%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(24 191 146)%22/%3E%3Crect x=%22204%22 y=%22216%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%22210%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(-28 231 210)%22/%3E%3Cellipse cx=%22191%22 cy=%22224%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(24 191 224)%22/%3E%3Crect x=%22204%22 y=%22301%22 width=%2214%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.5%22/%3E%3Cellipse cx=%22231%22 cy=%22295%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(-28 231 295)%22/%3E%3Cellipse cx=%22191%22 cy=%22309%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.5%22 transform=%22rotate(24 191 309)%22/%3E%3Crect x=%22290%22 width=%2215%22 height=%22360%22 fill=%22%2327321f%22 opacity=%220.75%22/%3E%3Crect x=%22289%22 y=%2271%22 width=%2217%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%2265%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(-28 319 65)%22/%3E%3Cellipse cx=%22276%22 cy=%2279%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(24 276 79)%22/%3E%3Crect x=%22289%22 y=%22149%22 width=%2217%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%22143%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(-28 319 143)%22/%3E%3Cellipse cx=%22276%22 cy=%22157%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(24 276 157)%22/%3E%3Crect x=%22289%22 y=%22227%22 width=%2217%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%22221%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(-28 319 221)%22/%3E%3Cellipse cx=%22276%22 cy=%22235%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(24 276 235)%22/%3E%3Crect x=%22289%22 y=%22312%22 width=%2217%22 height=%223%22 fill=%22%2334422a%22 opacity=%220.75%22/%3E%3Cellipse cx=%22319%22 cy=%22306%22 rx=%2218%22 ry=%224%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(-28 319 306)%22/%3E%3Cellipse cx=%22276%22 cy=%22320%22 rx=%2216%22 ry=%223.5%22 fill=%22%232f3d26%22 opacity=%220.75%22 transform=%22rotate(24 276 320)%22/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;padding:14px 10px 40px;color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;
+  background:var(--bg) var(--bgimg);}
+a{color:var(--link)}
+.wrap{max-width:900px;margin:0 auto}
+.paper{background:var(--paper);border:3px double var(--line);padding:14px 18px;margin-bottom:14px;
+  box-shadow:4px 4px 0 rgba(0,0,0,.18)}
+header.paper{text-align:center}
+h1{margin:4px 0 2px;font-family:"Courier New",monospace;font-size:clamp(1.6rem,6vw,2.4rem);letter-spacing:.08em}
+.sub{margin:0 auto;max-width:34em;color:var(--muted);font-size:.95rem}
+.ticker{overflow:hidden;white-space:nowrap;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);
+  margin:10px 0 4px;font-family:"Courier New",monospace;font-size:.85rem;color:var(--muted)}
+.ticker span{display:inline-block;padding-left:100%;animation:tick 28s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:6px}
+button,select,input{font:inherit;color:var(--ink)}
+.btn{background:var(--head);border:2px outset var(--line);padding:3px 10px;cursor:pointer;font-family:"Courier New",monospace;font-size:.85rem}
+.btn:active{border-style:inset}
+#gifs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+#gifs img{max-width:100%;height:auto;border:2px inset var(--line);image-rendering:auto}
+#garden{display:block;width:100%;height:auto;border:2px inset var(--line);margin-top:10px}
+.ripple{fill:none;stroke:var(--sandline);stroke-width:1.5;animation:rip 5s ease-in-out infinite}
+.ripple:nth-of-type(2n){animation-delay:1.6s}
+@keyframes rip{0%,100%{opacity:.35}50%{opacity:1}}
+.note{border:1px dashed var(--line);background:var(--hover);padding:8px 12px;margin:0 0 12px;font-size:.88rem}
+.note p{margin:2px 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.controls input,.controls select{background:var(--paper);border:2px inset var(--line);padding:4px 6px}
+.controls input{flex:1 1 160px;min-width:0}
+.meta{font-family:"Courier New",monospace;font-size:.8rem;color:var(--muted);margin:0 0 8px}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:6px 8px;text-align:left;vertical-align:top;border-bottom:1px dotted var(--line)}
+th{background:var(--head);border:2px outset var(--line);font-family:"Courier New",monospace;font-size:.8rem;cursor:pointer;user-select:none;white-space:nowrap}
+tr.main:hover{background:var(--hover)}
+.rowbtn{background:none;border:0;padding:0;text-align:left;cursor:pointer;font-weight:bold;color:var(--link);text-decoration:underline dotted}
+.detail{padding:6px 4px 10px;font-size:.92rem}
+.detail p{margin:4px 0}
+.map{display:grid;grid-template-columns:max-content max-content max-content;column-gap:12px;row-gap:1px;margin:6px 0 8px;font-size:.88rem;align-items:center}
+.map .bar{font-family:"Courier New",monospace;letter-spacing:.12em;color:var(--link)}
+.detail .k{font-family:"Courier New",monospace;font-size:.78rem;color:var(--muted);text-transform:uppercase}
+.vendor{color:var(--muted);font-size:.85rem}
+.vid a{margin-right:6px;white-space:nowrap}
+.tag{font-family:"Courier New",monospace;font-size:.72rem;color:var(--muted)}
+footer.paper{font-size:.82rem;color:var(--muted);text-align:center}
+.leaf{position:fixed;top:-40px;pointer-events:none;font-size:1.3rem;opacity:.7;animation:fall linear infinite;z-index:5}
+@keyframes fall{to{transform:translate(70px,110vh) rotate(300deg)}}
+@media (max-width:640px){.hide-sm{display:none}.paper{padding:10px 10px}}
+@media (prefers-reduced-motion:reduce){.leaf{display:none}.ticker span,.ripple{animation:none;padding-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><button class="btn" id="theme" type="button">lights off</button></div>
+
+  <header class="paper">
+    <h1>~ Gaiwan Notes ~</h1>
+    <p class="sub">A small-pot tea journal. Chinese and Japanese leaf, brewed in a gaiwan: little leaf, little water, many short infusions.</p>
+    <div class="ticker" aria-hidden="true"><span>~ welcome, pour yourself a cup ~ steep slowly ~ the third infusion is usually the best one ~ more notes coming soon ~</span></div>
+    <div id="gifs"></div>
+    <svg id="garden" viewBox="0 0 600 150" role="img" aria-label="Animated zen garden with raked sand and three rocks">
+      <rect width="600" height="150" fill="var(--sand)"/>
+      <g fill="none" stroke="var(--sandline)" stroke-width="1.5">
+        <path d="M0 18 Q75 8 150 18 T300 18 T450 18 T600 18"/>
+        <path d="M0 32 Q75 22 150 32 T300 32 T450 32 T600 32"/>
+        <path d="M0 118 Q75 108 150 118 T300 118 T450 118 T600 118"/>
+        <path d="M0 132 Q75 122 150 132 T300 132 T450 132 T600 132"/>
+      </g>
+      <g>
+        <circle class="ripple" cx="150" cy="78" r="34"/><circle class="ripple" cx="150" cy="78" r="46"/><circle class="ripple" cx="150" cy="78" r="58"/>
+        <circle class="ripple" cx="440" cy="82" r="30"/><circle class="ripple" cx="440" cy="82" r="42"/><circle class="ripple" cx="440" cy="82" r="54"/>
+        <circle class="ripple" cx="300" cy="62" r="18"/><circle class="ripple" cx="300" cy="62" r="28"/>
+      </g>
+      <ellipse cx="150" cy="80" rx="26" ry="16" fill="var(--rock)"/><ellipse cx="160" cy="71" rx="14" ry="10" fill="var(--rock)" opacity=".8"/>
+      <ellipse cx="440" cy="84" rx="22" ry="14" fill="var(--rock)"/>
+      <ellipse cx="300" cy="64" rx="10" ry="7" fill="var(--rock)"/>
+    </svg>
+  </header>
+
+  <main class="paper">
+    <div class="note">
+      <p>How I steep: my leaf amounts, water temperatures and steep times are based on <a id="steeplink" target="_blank" rel="noopener noreferrer">Yunomi's Japanese Tea Steeping Techniques guide</a>.</p>
+      <p id="shopline" hidden>Want to try these? <a id="shoplink" target="_blank" rel="noopener noreferrer">Order from Yunomi with my referral link</a> to get 20% off (Yunomi sets the terms). If you do, I earn Yunomi Reward points, at no extra cost to you.</p>
+    </div>
+    <div class="controls">
+      <input id="q" type="search" placeholder="search teas, places, flavors..." aria-label="Search teas">
+      <select id="type" aria-label="Filter by tea type"><option value="">all types</option></select>
+      <button class="btn" id="random" type="button">pick a tea for me</button>
+    </div>
+    <p class="meta" id="meta"></p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th data-key="name" aria-sort="none">Tea</th>
+          <th data-key="producer" class="hide-sm">Producer</th>
+          <th data-key="type">Type</th>
+          <th data-key="region" class="hide-sm">Region</th>
+          <th>Stands out</th>
+          <th>Videos</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="paper">
+    <p>Tap a tea's name for tasting notes and the brew card. Taste scores run 1 to 5 for how strongly each flavor shows up. They are my own opinion, not a quality grade.</p>
+    <p>The Yunomi referral link at the top earns me Reward points if you order through it, at no extra cost to you. My other links are plain.</p>
+    <p class="tag" id="status"></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  // ---- settings you can edit ----
+  var SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTZgqlwejAdMSrnMWgyWrsYgII5mMC7MF-eR19Ujs4zKawsDuICIvI2Bt0GMp2oEmn8JJQ2yywjrhZl/pub?output=csv";
+  var GIF_FILES = ["img/zen1.gif","img/zen2.gif","img/zen3.gif"]; // optional: drop gifs in an img/ folder
+  var AFFILIATE_URL = "https://refrr.app/j07VKUR6IK/2232"; // paste your Yunomi affiliate link between the quotes (leave empty to hide the shop line)
+  var STEEP_GUIDE_URL = "https://yunomi.life/pages/japanese-tea-steeping-techniques";
+  var AFFILIATE_PARAM = ""; // optional: a tracking parameter added to every Yunomi tea link, written like  ref=yourcode  (leave empty until you know it)
+  var HIDE_UNTASTED = false; // true = only show teas you have rated or marked Tasted
+  // --------------------------------
+  var FALLBACK = [{"id": "0287", "name": "Warakake - Straw Shaded Fukamushicha", "producer": "Furuichi Seicha", "type": "Fukamushicha (straw shaded)", "cultivar": "", "region": "Chiran, Kagoshima", "harvest": "Spring 2026", "vendorNotes": "Furuichi Seicha: family-run tea factory in Minamikyushu, Kagoshima. Farmer Kuwazuru Sumiyoshi is the only farmer carrying on the traditional method of shading tea leaves directly with straw (warakake, 'straw covered'). Deep-steamed. Yunomi suggests: 3-5 g, 200 ml, 70C/160F, 60-90 sec; resteep 2-3 times; cooler water for more sweetness and umami.", "tasting": "A truly high end Sencha that deserves a first steep in the Gyokuro style, I feel like the standard 200ml first steep is a disservice to the tea. An umami to wake up your tongue followed by sweet and savory notes with a trailing dark chocolate bitterness. Easy recommendation for anyone who has tried a Fukamushi or Gyokuro and wants to go deeper. The second steep is truly shocking here, the original character is preserved beautifully, a touch less umami a little more vegetal. A legendary Sencha, perhaps the best I've ever had as of 2026.", "leaf": 5, "vessel": 50, "temp": 45, "steeps": 180, "yunomi": "https://yunomi.life/products/furuichi-seicha-warakake-straw-shaded-fukamushicha", "short": "", "long": "", "status": "Tasted", "vegetal": 3, "umami": 5, "sweetness": 2, "bitterness": 3, "toastiness": 2, "astringency": 1, "strainer": "Y"}, {"id": "0631", "name": "Asamushi Sencha Uji Hikari", "producer": "Shogyokuen", "type": "Asamushi Sencha", "cultivar": "Uji Hikari", "region": "Kyoto", "harvest": "May", "vendorNotes": "Shogyokuen: family-run tea factory est. 1827, Kyotanabe, Kyoto. CEO Hiroshi Kobayashi is an award-winning blender and one of 13 holders of Japan's top (level 10) tea appraisal rank. Light-steamed (asamushi) sencha. Yunomi suggests: 3-5 g, 200 ml, 70C/158F, 30-60 sec; second steep only 5-15 sec, later steeps 45-60 sec.", "tasting": "A Sencha that I'm happy I steeped like a Gyokuro. A deep savory umami that commands your attention and stays with you. Second steep is an experience, much less umami, changes entirely to a sweet bright profile. A legendary Sencha, absolute must for lovers of steamed green tea.", "leaf": 5, "vessel": 50, "temp": 45, "steeps": 180, "yunomi": "https://yunomi.life/products/shogyokuen-sencha-uji-hikari", "short": "", "long": "", "status": "Tasted", "vegetal": 1, "umami": 5, "sweetness": 3, "bitterness": 2, "toastiness": 3, "astringency": 1, "strainer": "N"}, {"id": "0634", "name": "Superior Genmaicha", "producer": "Shogyokuen", "type": "Genmaicha", "cultivar": "", "region": "Uji, Kyoto", "harvest": "", "vendorNotes": "Shogyokuen: family-run tea factory est. 1827, Kyotanabe, Kyoto.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/shogyokuen-superior-genmaicha", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0093", "name": "Kyobancha Smoky Roasted Green Tea", "producer": "Azuma Tea Garden", "type": "Kyobancha (smoky roasted)", "cultivar": "", "region": "Wazuka, Kyoto", "harvest": "March", "vendorNotes": "Azuma Chaen: family-owned, fourth-generation tea farm and factory in Wazuka Village, Kyoto, specializing in tencha. Winter-grown leaves harvested in March before the spring harvest, steamed, dried without rolling, then deep-roasted: extra smoky, almost tobacco-like.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/azuma-tea-garden-kyobancha-smoky-roast?variant=39546217463913&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0643", "name": "Green Hojicha Kaguwashi", "producer": "Sueyoshi Tea Atelier", "type": "Green Hojicha", "cultivar": "", "region": "Soo, Kagoshima", "harvest": "Spring", "vendorNotes": "Sueyoshi Tea Atelier: third-generation farm in Soo, Kagoshima, using Chagusaba (grass-mulch) farming. Very light roast, stopped just before the leaves turn brown. Sweet, toasty aroma; hojicha toastiness with sweet vegetal notes and a slightly astringent finish. Great Taste Awards 2026 (2 stars). Yunomi suggests: 5 g, 200 ml, 80C/176F, 60 sec.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/sueyoshi-tea-atelier-003-green-hojicha?variant=43081554067561&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0012", "name": "Hojicha (Dark Roast)", "producer": "Obubu Tea", "type": "Hojicha (dark roast)", "cultivar": "", "region": "Wazuka, Kyoto", "harvest": "Summer", "vendorNotes": "Obubu Tea (Kyoto Obubu Tea Farms). Smooth, slightly smoky, light and sweet, with little of the bitterness of regular green tea. Re-steeps about 4 times. Yunomi suggests: 5 g, 200 ml, 90C/194F, 60 sec, soft water.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/obubu-12-hojicha-dark-roast?variant=21571252224105&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0152", "name": "Sugabow Gyokuro Karigane Hojicha", "producer": "Yamane-en", "type": "Hojicha (roasted gyokuro stem)", "cultivar": "", "region": "Uji, Kyoto", "harvest": "Spring", "vendorNotes": "Yamane-en: family-run tea shop in Sugamo, Tokyo (tea master Michio Shiobara). Gyokuro stems (karigane) from Uji roasted in an iron pot over strong heat, so only the surface is roasted and the tea's own flavor stays. Liquor is slightly cloudy. 'Sugabow' is a pun on Kagabou, a famous kukicha. Yunomi suggests: 5 g, 200 ml, 90C/194F, 60 sec.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/yamane-en-sugabou-gyokuro-karigane-hojicha?variant=4078108613&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0381", "name": "Yakushima Cedar Wood Smoked Hojicha", "producer": "Kaneroku Matsumoto Tea Garden", "type": "Smoked Hojicha", "cultivar": "", "region": "Shimada, Shizuoka", "harvest": "", "vendorNotes": "Kaneroku Matsumoto Tea Garden: family tea farm and factory in Shimada, Shizuoka (Hiroki Matsumoto). Roasted over Yakushima cedar wood: smoky and earthy but not overpowering. Suits winter, and can also be cold-brewed. Gold prize, Japan Tea Festival 2018 (Concours de The Japonais).", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/kaneroku-matsumoto-tea-garden-smoked-hojicha?variant=26680241029&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0078", "name": "Gyokuro Shiraore (Karigane Kukicha)", "producer": "Kurihara Tea", "type": "Gyokuro Kukicha (leaf stem)", "cultivar": "", "region": "Yabe Village, Yame, Fukuoka", "harvest": "Spring 2026", "vendorNotes": "Kurihara Seicha: family farm (father and two sons), about 3 hectares at 300-700 m. Made from stems filtered out of their gyokuro production, so it is considered the top grade of kukicha. Umami like gyokuro thanks to high theanine. Machine harvested. Called shiraore in Kyushu and karigane in Kyoto.", "tasting": "Has a dry flavor. It's a very subtle tea, all the flavors seem subdued. Sweet and light a reasonable daily drinker but doesn't really have the complexity of a nice Gyokuro or Fukamushi Sencha.", "leaf": 5, "vessel": 150, "temp": 65, "steeps": 60, "yunomi": "https://yunomi.life/products/kurihara-tea-15-gyokuro-shira-ore-kukicha-stem-tea?variant=32427599365&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 3, "umami": 1, "sweetness": 4, "bitterness": 2, "toastiness": 1, "astringency": 1, "strainer": "Y"}, {"id": "0510", "name": "Uji Gyokuro - Gokou & Uji Midori (JAS Organic)", "producer": "Nagatani Tea", "type": "Gyokuro", "cultivar": "Gokou, Uji Midori", "region": "Yuyadani Valley, Ujitawara, Kyoto", "harvest": "May", "vendorNotes": "Nagatani Tea: family-owned tea factory in Ujitawara for 120+ years, using its own organically grown fields. JAS certified organic, shaded. Gokou brings an earthy aroma and deep umami; Uji Midori (selected 1985) adds a floral, creamy aroma with lighter umami.", "tasting": "Extremely bright and crisp. Very unique due to zero astringency, low umami, high vegetal taste. 2nd steep extremely similar to the first, vegetal flavor just slightly muted from the first steep.", "leaf": 5, "vessel": 50, "temp": 45, "steeps": 180, "yunomi": "https://yunomi.life/products/nagatani-tea-organic-uji-gyokuro-gokou-uji-midori?variant=32865376108649&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 5, "umami": 2, "sweetness": 2, "bitterness": 2, "toastiness": 1, "astringency": 1, "strainer": "N"}, {"id": "0751", "name": "Gyokuro Saemidori - Kuchikiri (Naturally Grown)", "producer": "Nishi Tea Farm (packed by Yunomi)", "type": "Gyokuro", "cultivar": "Saemidori", "region": "Kirishima, Kagoshima", "harvest": "Spring 2026", "vendorNotes": "Single-estate, single-cultivar Saemidori gyokuro, grown organically (certification available only to wholesale buyers). Shaded about 3-4 weeks. Named kuchikiri after the winter unsealing of aged tea: aged about 9 months, then lightly green-roasted to bring out sweetness. Smooth and rich in umami.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/kuchikiri-saemidori-gyokuro-from-kirishima-kagoshima-by-yunomi?variant=21281386954857&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "1067", "name": "Ancient Mist - Premium Sencha (First Flush)", "producer": "Denroku Tea Garden", "type": "Sencha", "cultivar": "Zairai", "region": "Kasuga, Gifu", "harvest": "Spring 2026", "vendorNotes": "Denroku Tea Garden: small family-run farm at the foot of Mount Ibuki; much of the tea is drunk locally. Heirloom (zairai) bushes with about 700 years of local tea heritage, grown without pesticides. Misty, cool mountain climate; fresh and umami-rich with a delicate fruity note and a clean, lingering finish.", "tasting": "Has the taste and aroma of a traditional black tea. Lighter and fainter, reminds me more of a Chinese style green tea than Japanese style.", "leaf": 5, "vessel": 150, "temp": 70, "steeps": 60, "yunomi": "https://yunomi.life/products/1067-g1-ancient-mist-premium-sencha-first-flush?variant=43219899613289&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 1, "umami": 1, "sweetness": 1, "bitterness": 3, "toastiness": 1, "astringency": 4, "strainer": "N"}, {"id": "1055", "name": "Imperial Sencha", "producer": "Nitta Tea Farm", "type": "Kabuse Sencha (lightly shaded)", "cultivar": "Blend", "region": "Shirakawa, Gifu", "harvest": "Spring 2025", "vendorNotes": "Nitta Tea Farm: grows and processes its tea locally in the cool, misty mountains of Shirakawa, Gifu, using Gifu Clean Agriculture certified tea. Shaded 7-10 days before harvest to soften bitterness. Balanced sweetness, umami, and gentle astringency; smooth but full-bodied, with a clean finish and elegant aroma.", "tasting": "Has that classic Sencha clear and bright taste with nice vegetal after taste. Not forgiving to longer steeps, loses its best components in a Gyokuro style brew. Builds up bitterness and astringency fast.", "leaf": 5, "vessel": 150, "temp": 70, "steeps": 60, "yunomi": "https://yunomi.life/products/1054-g1-nitta-seicha-imperial-sencha?variant=43113788604521&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 3, "umami": 2, "sweetness": 2, "bitterness": 3, "toastiness": 1, "astringency": 3, "strainer": "N"}, {"id": "0922", "name": "Wakaba no Kaori, Kukicha Stem Tea", "producer": "Morita Tea Shop", "type": "Kukicha (stem tea)", "cultivar": "Yabukita", "region": "Blended in Sayama, Saitama", "harvest": "May", "vendorNotes": "Morita Tea Shop: family blender of about 80 years in Sayama, Saitama, who buys unfinished tea (aracha) from farms across Japan, so Sayama is where it is blended rather than where the leaf grew. Stems from the first-flush harvest only. Yunomi rates it 5/5 for aroma, 3/5 umami, 1/5 astringency; bright yellow-green liquor, lush aroma, soft mouthfeel. Yunomi suggests: 4 g, 100 ml, 85C/185F, 30 sec; second steep 30 sec at 90C/194F with 70 ml.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/morita-tea-shop-wakaba-no-kaori-kukicha-stem-tea?variant=39859810336873&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0605", "name": "No. 30 Shincha Saemidori Fukamushicha - Connoisseur's Choice", "producer": "Seikoen Tea Factory", "type": "Shincha Fukamushicha", "cultivar": "Saemidori", "region": "Leaf: Kagoshima; refined in Itoigawa, Niigata", "harvest": "2026", "vendorNotes": "Yunomi page no longer available; details are from the Japanese package label. Label: Shincha (new tea) No. 30, 80 g, nitrogen-flushed, domestic green tea only, best before April 2027 (this bag). Manufacturer on the label is Seikoen (正香園), a tea finishing factory in Itoigawa, Niigata (same address Yunomi lists for Seikoen Tea Factory; president Yoshiyuki Matsuki). Label advises drinking soon after opening.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0067", "name": "Shin (Heart) - Premium Gyokuro, Naturally Grown", "producer": "Kurihara Tea", "type": "Gyokuro", "cultivar": "", "region": "Yabe, Yame, Fukuoka", "harvest": "2026", "vendorNotes": "Yunomi flavor guide: umami strong, sweetness strong, astringency weak, bitterness weak. Vinyl-shaded ~3 weeks, machine-harvested, medium steam. Yabe, Yame (Fukuoka); organic conversion in progress.", "tasting": "Strong umami front end with a really nice lingering bitterness similar to the darkest dark chocolate. 2nd steep at 180ml still has a decent amount of umami, plenty of robust savory flavor.", "leaf": 5, "vessel": 50, "temp": 45, "steeps": 180, "yunomi": "https://yunomi.life/products/kurihara-tea-03-premium-gyokuro-green-tea", "short": "", "long": "", "status": "Tasted", "vegetal": 2, "umami": 4, "sweetness": 1, "bitterness": 3, "toastiness": 2, "astringency": 1, "strainer": "N"}, {"id": "0066", "name": "Den (Tradition) - Heritage Gyokuro", "producer": "Kurihara Tea", "type": "Gyokuro", "cultivar": "", "region": "Yabe Village, Yame, Fukuoka", "harvest": "Spring 2026", "vendorNotes": "Kurihara Seicha: family farm (father and two sons), about 3 hectares at 300-700 m. Grown under traditional handmade bamboo/straw shading; apex buds are removed so the flavor goes into hand-picked lateral buds. Yunomi flavor guide: umami 5/5, sweetness 5/5, astringency 1/5; rich umami aroma. Medium steam, but at high temperature the liquor resembles deep-steamed. Sold as fresh new tea (not aged), for drinking fresh or aging yourself. Brewed leaves are edible after 3-4 steeps.", "tasting": "Strong punch of umami that meanders in the back of the throat for some time after. Savory and satisfying. This one feels like the ideal introduction to Gyokuro for a newbie. Second steep is wonderful, still has traces of umami but they share the spotlight with light vegetal and sweet notes.", "leaf": 5, "vessel": 50, "temp": 45, "steeps": 180, "yunomi": "https://yunomi.life/products/kurihara-tea-02-heritage-gyokuro-green-tea?variant=41212561490025&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 2, "umami": 4, "sweetness": 2, "bitterness": 2, "toastiness": 2, "astringency": 1, "strainer": "N"}, {"id": "0610", "name": "Naturally Grown Kyobancha (Winter-roasted)", "producer": "Shinichi Kihara", "type": "Kyobancha", "cultivar": "", "region": "Wazuka Village, Kyoto", "harvest": "March", "vendorNotes": "Shinichi Kihara, naturally grown. Kyobancha is made from leaves and twigs that matured over winter, harvested in March, steamed and dried unrolled, then roasted (roasted fresh when Yunomi orders). Smoky aroma with a flavor that is both smoky and sweet; woodsy. Yunomi calls it 'bancha for babies' for its very low caffeine. Rarely offered outside Japan. Bulky because the leaves are unrolled.", "tasting": "One of the most pleasant afternoon or nighttime cups you can have. Subtle sweetness and a light toasty feeling that just feels relaxing. A warning, the leaves are large so to get the leaf weight you need, add more than you would think. Affordable and delicious for any tea lover not just a Japanese style tea explorer.", "leaf": 5, "vessel": 150, "temp": 85, "steeps": 60, "yunomi": "https://yunomi.life/products/kihara-naturally-grown-kyobancha-winter-roasted-green-tea-leaves?variant=39778074132585&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 2, "umami": 1, "sweetness": 4, "bitterness": 1, "toastiness": 3, "astringency": 1, "strainer": "N"}, {"id": "0603", "name": "No. 10 Shincha Saemidori Fukamushicha - Premium", "producer": "Seikoen Tea Factory", "type": "Shincha Fukamushicha", "cultivar": "Saemidori", "region": "Leaf: Kagoshima; refined in Itoigawa, Niigata", "harvest": "April", "vendorNotes": "Seikoen Tea Factory: family-run finishing factory in Itoigawa, Niigata (president Yoshiyuki Matsuki) refining Kagoshima leaf. Deep-steamed fukamushicha with a deep, opaque green liquor. Saemidori is a 1969 cross of Asatsuyu (rich umami) and Yabukita. Yunomi suggests: 4 g, 200 ml, 70C/160F, 30 sec (hotter for more astringency, cooler for more sweetness). Listing now sold out on Yunomi.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/seikoen-tea-factory-fukamushicha-kagoshima-premium?variant=41484278857833&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0640", "name": "Fukamushicha Kirari 31 Single Cultivar (Nihoncha Awards Platinum)", "producer": "Shuchi Tea Garden (refined by Osada Tea)", "type": "Fukamushicha", "cultivar": "Kirari 31", "region": "Morimachi, Shizuoka", "harvest": "April", "vendorNotes": "Shuchi Tea Garden grows it (single-cultivar Kirari 31, a new and still rare cultivar); refined by Osada Tea (est. 1948; 4th-generation tea master Natsumi Osada holds an 8th-dan tea appraisal rank). The 2022 harvest won the Platinum Medal at the 2022 Nihoncha Awards. Yunomi suggests: 3 g, 200 ml, 70C/158F, 60 sec; resteep 2-3 times, with the second steep as short as 10 sec.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/shuchi-tea-garden-fukamushicha-green-tea-kirari-31-single-cultivar-2022-nihoncha-awards-platinum-medal-winner-refined-by-osada-tea?variant=40294359990377&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0641", "name": "Furusato no Hana Saemidori Fukamushi Kabusecha (Naturally Grown)", "producer": "Sueyoshi Tea Atelier", "type": "Fukamushi Kabusecha", "cultivar": "Saemidori", "region": "Soo, Kagoshima", "harvest": "Late April 2026", "vendorNotes": "Sueyoshi Tea Atelier (third-generation farm; Chagusaba farming, grown without pesticides or chemical fertilizers). Shaded, deep-steamed, lightly green-roasted. Yunomi calls it the farmer's finest tea. Flavor guide: umami 5/5, sweetness 4/5, green roast 3/5, bitterness 2/5, astringency 1/5. Good cold-brewed. Great Taste Awards 2026 (2 stars). Yunomi suggests: 5 g, 200 ml, 70C/160F, 60 sec.", "tasting": "", "leaf": "", "vessel": "", "temp": "", "steeps": "", "yunomi": "https://yunomi.life/products/sueyoshi-tea-atelier-001-furusato-no-hana-saemidori-fukamushi-kabusecha-from-kagoshima?variant=43056961814633&sso=silent", "short": "", "long": "", "status": "To taste", "vegetal": "", "umami": "", "sweetness": "", "bitterness": "", "toastiness": "", "astringency": "", "strainer": ""}, {"id": "0055", "name": "Mountain-grown Fukamushi Sencha, Yabukita (JAS Organic)", "producer": "NaturaliTea", "type": "Fukamushi Sencha", "cultivar": "Yabukita", "region": "Fujieda, Shizuoka", "harvest": "May 2026", "vendorNotes": "NaturaliTea (Kinezuka family): JAS certified organic, grown pesticide-free with organic compost. Mountain-grown Yabukita; only lightly extended steaming because mountain leaves are delicate, which gives a balance of astringency and sweetness with hints of soft young leaf buds.", "tasting": "I did attempt this with the Gyokuro steeping also but that had a strong astringency. The Fukamushi style steep suits this tea much better. When steeped well is bright and crisp, vegetal, with a subtle sweetness and only a hint of astringency. A nice daily drinking flavor.", "leaf": 5, "vessel": 150, "temp": 65, "steeps": 60, "yunomi": "https://yunomi.life/products/naturalitea-19-mountain-grown-fukamushi-sencha-yabukita", "short": "", "long": "", "status": "Tasted", "vegetal": 3, "umami": 1, "sweetness": 2, "bitterness": 1, "toastiness": 1, "astringency": 3, "strainer": "N"}, {"id": "0252", "name": "Yame Sencha Okumidori - Mountain Grown Single Cultivar", "producer": "Chiyonoen Tea Garden", "type": "Sencha", "cultivar": "Okumidori", "region": "Upper mountains of Yabe Village, Yame, Fukuoka (about 600 m)", "harvest": "Spring 2026", "vendorNotes": "Chiyonoen Tea Garden: third-generation farm run by husband and wife Masashi and Eri Harashima, specializing in mountain-grown sencha and gyokuro; its most popular single-cultivar sencha. Okumidori is a late-maturing cultivar with strong taste and aroma, often used for matcha. Steamed slightly strongly (not deep-steamed) and fired slightly: refreshing aroma, fruity aftertaste. Yunomi suggests: 5 g, 160 ml, 80C/176F, 60-90 sec; resteep 3 times.", "tasting": "A great example of how steamed Sencha can stand out so uniquely in the world of tea with its bold lingering umami flavors. I would never turn down a sip of this tea. It isn't the top in any specific category but it's incredibly balanced and satisfying, with a really pleasant second steeping as well. I would happily have this any morning, I feel the flavor profile encourages presence.", "leaf": 5, "vessel": 50, "temp": 45, "steeps": 180, "yunomi": "https://yunomi.life/products/chiyonoen-tea-garden-mountain-grown-single-cultivar-sencha-okumidori?variant=39933437706345&sso=silent", "short": "", "long": "", "status": "Tasted", "vegetal": 3, "umami": 3, "sweetness": 2, "bitterness": 3, "toastiness": 1, "astringency": 1, "strainer": "N"}];
+
+  var teas = [], sortKey = "name", sortDir = 1, rendered = [];
+  var $ = function(id){ return document.getElementById(id); };
+
+  function el(tag, cls, text){
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+  function safeUrl(u){
+    try { var x = new URL(u); return (x.protocol === "https:" || x.protocol === "http:") ? x.href : ""; }
+    catch(e){ return ""; }
+  }
+  function yunomiHref(u){
+    var s = safeUrl(u); if (!s) return "";
+    try {
+      var x = new URL(s);
+      if (/(^|\.)yunomi\.life$/.test(x.hostname)){
+        x.searchParams.delete("sso");
+        if (AFFILIATE_PARAM){
+          var p = AFFILIATE_PARAM.replace(/^[?&]/, ""), q = p.indexOf("=");
+          if (q > 0) x.searchParams.set(p.slice(0, q), p.slice(q + 1));
+        }
+      }
+      return x.href;
+    } catch(e){ return s; }
+  }
+  function parseCSV(text){
+    var rows = [], row = [], f = "", inQ = false, i, c;
+    for (i = 0; i < text.length; i++){
+      c = text.charAt(i);
+      if (inQ){
+        if (c === '"'){ if (text.charAt(i+1) === '"'){ f += '"'; i++; } else inQ = false; }
+        else f += c;
+      } else if (c === '"') inQ = true;
+      else if (c === ","){ row.push(f); f = ""; }
+      else if (c === "\n" || c === "\r"){
+        if (c === "\r" && text.charAt(i+1) === "\n") i++;
+        row.push(f); f = ""; rows.push(row); row = [];
+      } else f += c;
+    }
+    if (f !== "" || row.length){ row.push(f); rows.push(row); }
+    return rows;
+  }
+  var COLS = {
+    id:["yunomi #"], name:["tea name"], producer:["producer"], type:["tea type"], cultivar:["cultivar"], region:["region"],
+    harvest:["harvest"], vendorNotes:["vendor notes"], tasting:["tasting notes"], leaf:["leaf (g)"], vessel:["vessel (ml)"],
+    temp:["water temp (c)"], steeps:["steep time (sec)","steep times (sec)"],
+    umami:["umami (1-5)"], vegetal:["vegetal (1-5)"], sweetness:["sweetness (1-5)"], bitterness:["bitterness (1-5)"],
+    astringency:["astringency (1-5)","astringentcy (1-5)"], toastiness:["toastiness (1-5)"],
+    strainer:["strainer"], yunomi:["yunomi link"], short:["short video url"], long:["long video url"], status:["status"]
+  };
+  var AXES = [["umami","Umami"],["vegetal","Vegetal"],["sweetness","Sweetness"],["bitterness","Bitterness"],["astringency","Astringency"],["toastiness","Toastiness"]];
+  function findCol(head, names){
+    for (var i = 0; i < names.length; i++){ var j = head.indexOf(names[i]); if (j >= 0) return j; }
+    return -1;
+  }
+  function rowsToTeas(rows){
+    if (!rows.length) return [];
+    var head = rows[0].map(function(h){ return h.trim().toLowerCase(); }), idx = {}, k;
+    for (k in COLS) idx[k] = findCol(head, COLS[k]);
+    var out = [];
+    rows.slice(1).forEach(function(r){
+      var o = {};
+      for (k in COLS) o[k] = idx[k] >= 0 ? (r[idx[k]] || "").trim() : "";
+      if (o.name) out.push(o);
+    });
+    return out;
+  }
+  function num(v){ var n = parseFloat(v); return isNaN(n) ? "" : n; }
+  function hasScores(t){ return AXES.some(function(a){ return num(t[a[0]]) !== ""; }); }
+  function tasted(t){
+    return hasScores(t) || /^(tasted|short filmed|long filmed|published)$/i.test(String(t.status || ""));
+  }
+  function lead(t){
+    if (!hasScores(t)) return "-";
+    var max = 0, names = [];
+    AXES.forEach(function(a){ var n = num(t[a[0]]); if (n !== "" && n > max) max = n; });
+    AXES.forEach(function(a){ if (num(t[a[0]]) === max) names.push(a[1].toLowerCase()); });
+    return names.length > 2 ? "balanced" : names.join(" + ") + " " + max;
+  }
+  function bars(n){ var s = ""; for (var i = 0; i < 5; i++) s += i < n ? "\u25A0" : "\u25A1"; return s; }
+  function matches(t, q, type){
+    if (HIDE_UNTASTED && !tasted(t)) return false;
+    if (type && t.type !== type) return false;
+    if (!q) return true;
+    var hay = [t.name,t.producer,t.type,t.region,t.cultivar,t.tasting].join(" ").toLowerCase();
+    return hay.indexOf(q) !== -1;
+  }
+  function cmp(a, b){
+    var x = a[sortKey], y = b[sortKey];
+    if (sortKey === "overall"){
+      x = num(x); y = num(y);
+      if (x === "" && y === "") return 0;
+      if (x === "") return 1;
+      if (y === "") return -1;
+      return (y - x) * sortDir;
+    }
+    return String(x).localeCompare(String(y)) * sortDir;
+  }
+  function link(url, label){
+    var u = safeUrl(url); if (!u) return null;
+    var a = el("a", "", label); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; return a;
+  }
+  function line(parent, k, v){
+    if (v === "" || v === null || v === undefined) return;
+    var p = el("p"); p.appendChild(el("span", "k", k + ": ")); p.appendChild(document.createTextNode(v)); parent.appendChild(p);
+  }
+  function buildDetail(t){
+    var d = el("div", "detail");
+    line(d, "Tasting notes", t.tasting || "Not tasted yet.");
+    if (hasScores(t)){
+      var map = el("div", "map");
+      AXES.forEach(function(a){
+        var n = num(t[a[0]]); if (n === "") return;
+        map.appendChild(el("span", "k", a[1]));
+        map.appendChild(el("span", "bar", bars(n)));
+        map.appendChild(el("span", "", n + "/5"));
+      });
+      d.appendChild(map);
+    }
+    var brew = [];
+    if (t.leaf) brew.push(t.leaf + " g leaf");
+    if (t.vessel) brew.push(t.vessel + " ml");
+    if (t.temp) brew.push(t.temp + "C");
+    if (t.steeps) brew.push("steep " + t.steeps + " sec");
+    if (t.strainer) brew.push(/^y/i.test(t.strainer) ? "strainer" : "no strainer");
+    if (brew.length) line(d, "Brew card", brew.join("  \u00B7  "));
+    var origin = [t.cultivar && ("cultivar " + t.cultivar), t.harvest && ("harvest " + t.harvest), t.region].filter(Boolean).join("  \u00B7  ");
+    line(d, "About", origin);
+    if (t.vendorNotes){ var v = el("p", "vendor"); v.appendChild(el("span", "k", "From the vendor: ")); v.appendChild(document.createTextNode(t.vendorNotes)); d.appendChild(v); }
+    var links = el("p", "vid");
+    [link(t.short, "Short video"), link(t.long, "Long video"), link(yunomiHref(t.yunomi), AFFILIATE_PARAM ? "See it at Yunomi (affiliate link)" : "See it at Yunomi")].forEach(function(a){ if (a) links.appendChild(a); });
+    if (links.childNodes.length) d.appendChild(links);
+    return d;
+  }
+  function render(){
+    var q = $("q").value.trim().toLowerCase(), type = $("type").value;
+    var list = teas.filter(function(t){ return matches(t, q, type); }).sort(cmp);
+    var body = $("rows"); body.textContent = ""; rendered = [];
+    list.forEach(function(t){
+      var tr = el("tr", "main"), dr = el("tr"), dtd = el("td");
+      var nameTd = el("td"), btn = el("button", "rowbtn", t.name);
+      btn.type = "button"; btn.setAttribute("aria-expanded", "false");
+      nameTd.appendChild(btn);
+      if (!tasted(t)) nameTd.appendChild(el("div", "tag", "not tasted yet"));
+      tr.appendChild(nameTd);
+      tr.appendChild(el("td", "hide-sm", t.producer));
+      tr.appendChild(el("td", "", t.type));
+      tr.appendChild(el("td", "hide-sm", t.region));
+      tr.appendChild(el("td", "", lead(t)));
+      var vt = el("td", "vid");
+      [link(t.short, "short"), link(t.long, "long")].forEach(function(a){ if (a) vt.appendChild(a); });
+      if (!vt.childNodes.length) vt.textContent = "-";
+      tr.appendChild(vt);
+      dtd.colSpan = 6; dtd.appendChild(buildDetail(t)); dr.appendChild(dtd); dr.hidden = true;
+      btn.addEventListener("click", function(){
+        dr.hidden = !dr.hidden; btn.setAttribute("aria-expanded", String(!dr.hidden));
+      });
+      body.appendChild(tr); body.appendChild(dr);
+      rendered.push({btn: btn, dr: dr, tr: tr});
+    });
+    var n = teas.filter(function(t){ return !HIDE_UNTASTED || tasted(t); }).length;
+    var tn = teas.filter(tasted).length;
+    $("meta").textContent = list.length + " shown  |  " + n + " teas in the cabinet  |  " + tn + " tasted so far";
+    document.querySelectorAll("th[data-key]").forEach(function(th){
+      th.setAttribute("aria-sort", th.getAttribute("data-key") === sortKey ? (sortDir === 1 ? "ascending" : "descending") : "none");
+    });
+  }
+  function fillTypes(){
+    var sel = $("type"), seen = {};
+    teas.forEach(function(t){ if (t.type) seen[t.type] = 1; });
+    Object.keys(seen).sort().forEach(function(ty){ var o = el("option", "", ty); o.value = ty; sel.appendChild(o); });
+  }
+  function setTheme(t){
+    document.documentElement.setAttribute("data-theme", t);
+    $("theme").textContent = t === "dark" ? "lights on" : "lights off";
+    try { localStorage.setItem("tea-theme", t); } catch(e){}
+  }
+  function leaves(){
+    for (var i = 0; i < 7; i++){
+      var l = el("div", "leaf", "\uD83C\uDF43");
+      l.style.left = (5 + i * 14 + Math.random() * 6) + "%";
+      l.style.animationDuration = (16 + Math.random() * 14) + "s";
+      l.style.animationDelay = (-Math.random() * 20) + "s";
+      document.body.appendChild(l);
+    }
+  }
+  function gifs(){
+    var box = $("gifs"), got = 0;
+    GIF_FILES.forEach(function(src){
+      var im = new Image(); im.alt = "Zen garden animation";
+      im.onload = function(){ box.appendChild(im); got++; $("garden").style.display = "none"; };
+      im.src = src;
+    });
+  }
+  async function load(){
+    if (SHEET_CSV_URL){
+      try {
+        var res = await fetch(SHEET_CSV_URL, {cache: "no-store"});
+        if (!res.ok) throw new Error("bad response");
+        teas = rowsToTeas(parseCSV(await res.text()));
+        if (!teas.length) throw new Error("empty");
+        $("status").textContent = "Live from my tea spreadsheet.";
+      } catch(e){
+        teas = FALLBACK; $("status").textContent = "Showing a saved copy (couldn't reach the spreadsheet).";
+      }
+    } else {
+      teas = FALLBACK; $("status").textContent = "Showing the built-in list.";
+    }
+    fillTypes(); render();
+  }
+
+  $("q").addEventListener("input", render);
+  $("type").addEventListener("change", render);
+  document.querySelectorAll("th[data-key]").forEach(function(th){
+    th.addEventListener("click", function(){
+      var k = th.getAttribute("data-key");
+      if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }
+      render();
+    });
+  });
+  $("random").addEventListener("click", function(){
+    if (!rendered.length) return;
+    rendered.forEach(function(r){ r.dr.hidden = true; r.btn.setAttribute("aria-expanded", "false"); });
+    var pick = rendered[Math.floor(Math.random() * rendered.length)];
+    pick.dr.hidden = false; pick.btn.setAttribute("aria-expanded", "true");
+    pick.tr.scrollIntoView({behavior: "smooth", block: "center"});
+  });
+  $("theme").addEventListener("click", function(){
+    setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  });
+  var saved = null; try { saved = localStorage.getItem("tea-theme"); } catch(e){}
+  setTheme(saved === "dark" ? "dark" : "light");
+  var sg = safeUrl(STEEP_GUIDE_URL); if (sg) $("steeplink").href = sg;
+  var af = safeUrl(AFFILIATE_URL); if (af){ $("shoplink").href = af; $("shopline").hidden = false; }
+  leaves(); gifs(); load();
+})();
+</script>
+</body>
+</html>
